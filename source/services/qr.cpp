@@ -18,6 +18,8 @@
 #include <cstring>
 #include <mutex>
 #include <new>
+#define SELECT_OUT1 SELECT_OUT2
+#define PORT_CAM1 PORT_CAM2
 
 namespace tz
 {
